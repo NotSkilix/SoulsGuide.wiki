@@ -14,5 +14,3 @@ Paul GOBBE
 - #### [Retrospective](https://forge.iut-larochelle.fr/abourdy/retrog24_c2_soulsguide/-/wikis/Retrospective)
 - #### [V1 Scenario Presentation](https://forge.iut-larochelle.fr/abourdy/retrog24_c2_soulsguide/-/wikis/V1-Scenario-Presentation) 
 - #### [V2 Scenario Presentation](https://forge.iut-larochelle.fr/abourdy/retrog24_c2_soulsguide/-/wikis/V2-Scenario-Presentation)
-## Documentations:
-- #### [Doxygen's documentation](https://forge.iut-larochelle.fr/abourdy/retrog24_c2_soulsguide/-/blob/main/SoulsGuide/doc/html/index.html)
